@@ -5,9 +5,43 @@
     <meta name="viewport" content="width=<h1>Layout #2</h1>, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
+
+    <style>
+        body{
+            margin: 10%;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 50% auto;
+            grid-gap: 10px;
+        }
+        .container2{
+            display: grid;
+            grid-template-rows: 2fr 1fr ;
+        }
+        .box{
+            background-color: rgba(3, 3, 3, 0.815);
+            font-size: 20px;
+            color: white;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 10px;
+        }    
+    </style>
 </head>
 <body>
     <h1>Layout #4</h1>
-    
+    <div class="container">
+        <div class="box">One</div>
+        <div class="container2">
+            <div class="box">Two</div>
+            <div>
+                <div class="box">Three</div>
+                <div class="box">Four</div>
+            </div>
+        </div>
+    </div>
+    <div class="box">Five</div>
+
 </body>
 </html>
