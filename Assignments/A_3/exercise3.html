@@ -10,46 +10,41 @@
         body{
             margin: 10%;
         }
-        .container{
-            display: grid;
+        .flexbox-container{
+            display: flex;
+            flex-direction: row;
         }
-        .row div {
-            display: grid;
-            float: left;
-            margin-right: 10px;
-            margin-bottom: 10px;
-            border-radius: 5px;
-            width: 170px;
-            height: 60px;
-            font-size: 20px;
-            color: white;
+        .flexbox-container > div {
             background-color: rgba(3, 3, 3, 0.815);
-            padding-left: 15px;
-            padding-top: 15px;
+            color: white;
+            font-size: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            width: 100%;
+            margin: 5px;
+            height: 40px;
         }
     </style>
 </head>
 <body>
-    <h1>Layout #1</h1>
-    <div class="container">
-        <div class="row">
-            <div>One</div>
-            <div>Two</div>
-            <div>Three</div>
-            <div>Four</div>
-        </div>
-        <div class="row">
-            <div>Five</div>
-            <div>Six</div>
-            <div>Seven</div>
-            <div>Eight</div>
-        </div>
-        <div class="row">
-            <div>Nine</div>
-            <div>Ten</div>
-            <div>Eleven</div>
-            <div>Twelve</div>
-        </div>
+    <h1>Layout #1 <br> (Using CSS Flexbox)</h1>
+    <div class="flexbox-container">
+        <div>One</div>
+        <div>Two</div>
+        <div>Three</div>
+        <div>Four</div>
+    </div>
+    <div class="flexbox-container">
+        <div>Five</div>
+        <div>Six</div>
+        <div>Seven</div>
+        <div>Eight</div>
+    </div>
+    <div class="flexbox-container">
+        <div>Nine</div>
+        <div>Ten</div>
+        <div>Eleven</div>
+        <div>Twelve</div>
     </div>
 </body>
 </html>
