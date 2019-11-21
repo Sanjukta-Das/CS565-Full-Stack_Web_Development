@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Reverse Digits</h1>
+     <script>
+         function reverseDigits(){
+             var debug = false;
+             var input = 231756;
+             var temp = input
+             var output;
+
+             if(debug){
+                console.log("temp = " + temp);
+             }
+            output = temp % 10;
+            temp = parseInt((temp / 10));
+            if(debug){
+                console.log("output = " + output);
+                console.log("temp = " + temp);
+            }
+             while(temp > 0){
+                output = ((output * 10) + (temp % 10));
+                temp = parseInt((temp / 10));
+                if(debug){
+                    console.log("output = " + output);
+                    console.log("temp = " + temp);
+                }
+             }
+             console.log("input = " + input);
+             console.log("output = " + output);
+         }
+
+         reverseDigits();
+     </script>
+
+
+</body>
+</html>
