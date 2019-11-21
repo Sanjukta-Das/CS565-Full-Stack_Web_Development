@@ -5,11 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Document</title>
+    <style>
+      fieldset{
+        width:410px;
+        height:430px;
+        font-size: 25px;
+      }
+      input{
+       border: 1px solid darkgray;
+       font-size: inherit;
+      }
+      button{
+        margin-top: 15px;
+        margin-right: 15px;
+        background-color: white; 
+        font-size: 15px; 
+        padding-right: 15px; 
+        padding-left: 15px; 
+        border: 1px solid darkgray; 
+        border-radius: 5px; 
+        box-shadow: 1px 1px 1px darkgrey;
+      }
+    </style>
   </head>
   <body>
-    <div style="border: black">
       <form>
-        <fieldset style="width:300px; height:350px;">
+        <fieldset>
           <h1>HTML Form</h1>
           <p>
             <label>First Name: </label>
@@ -17,24 +38,19 @@
           </p>
           <p>
             <label>Last Name: </label>
-            <input type="text" name="LastName" />
+            <input type="text" name="LastName"/>
           </p>
           <p>
             <label>E-mail: </label>
-            <input type="text" name="eMail" />
+            <input type="text" name="eMail"/>
           </p>
-
           <p>
-            <input type="radio" name="undergrad" value="" />Undergraduate<br />
-            <input type="radio" name="graduate" value="" />Graduate<br />
+            <input type="radio" name="undergrad" value="" /> Undergraduate<br />
+            <input type="radio" name="graduate" value="" /> Graduate<br />
           </p>
-
-          <p>
             <button type="button">Submit</button>
             <button type="button">Reset</button>
-          </p>
         </fieldset>
       </form>
-    </div>
   </body>
 </html>
