@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Fizzbuxx App</h1>
+<!-- -----------------------------JavaScript----------------------------- -->
+    <script>
+        function fizzbuzzApp(){
+            var start = 1;
+            var end = 100;
+
+            var divisibleByThree, divisibleByFive;
+            var fizz = [];
+            var buzz = [];
+            var fizzbuzz = [];
+            var f = b = fb = 0;
+            for(var i = start; i <= end; i++){
+                divisibleByThree = i % 3;
+                divisibleByFive = i % 5;
+                if(divisibleByThree == 0 && divisibleByFive == 0){
+                    console.log(i + " = fizzbuzz");
+                }
+                else if(divisibleByThree == 0){
+                    console.log(i + " = fizz");
+                }
+                else if(divisibleByFive == 0){
+                    console.log(i + " = buzz");
+                }
+            }
+        }
+        fizzbuzzApp();
+    </script>
+<!-- -----------------------------JavaScript----------------------------- -->
+</body>
+</html>
