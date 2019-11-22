@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Document</title>
+
+    <style>
+      body {
+        margin: 15%;
+      }
+      span.outer-box{
+        display: block;
+        background-color: rgba(3, 3, 3, 0.815);
+        border-radius: 5px;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        margin: 5px;
+      }
+      span.inner-box1, span.inner-box2 {
+        display: inline-block;
+        background-color: rgba(3, 3, 3, 0.815);
+        border-radius: 5px;
+        color: white;
+        font-size: 20px;
+        padding: 15px;
+        margin: 5px;
+        height: 250px;
+      }
+      span.inner-box1{
+        width: 60px;
+      }
+      span.inner-box2{
+        width: 1150px;
+        padding-right: 35px;
+      }
+    </style>
+    
+  </head>
+  <body>
+    <h1>Layout #5</h1>
+    <div class="container">
+      <span class="outer-box">One</span>
+
+      <div class="inner-container">
+        <span class="inner-box1">Two</span>
+        <span class="inner-box2">Three</span>
+      </div>
+
+      <span class="outer-box">Four</span>
+    </div>
+  </body>
+</html>
