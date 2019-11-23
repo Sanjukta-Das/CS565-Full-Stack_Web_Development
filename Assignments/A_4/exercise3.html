@@ -40,15 +40,14 @@
             <button type="button" class="btn btn-primary" onclick="printInfo()">Submit</button>
             <button type="reset" class="btn btn-secondary">Reset</button>
         </form>
+        <script>
+            function printInfo(){
+                console.log("name : " + document.getElementById("name").value);
+                console.log("email : " + document.getElementById("email").value);
+                console.log("comment : " + document.getElementById("comment").value);
+                return false;
+            }           
+        </script>
     </div>
-
-    <script>
-        function printInfo(){
-            console.log("name : " + document.getElementById("name").value);
-            console.log("email : " + document.getElementById("email").value);
-            console.log("comment : " + document.getElementById("comment").value);
-            return false;
-        }           
-    </script>
   </body>
 </html>
