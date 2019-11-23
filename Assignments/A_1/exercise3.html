@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body{
+            width: 100%;
+            margin: auto;
+        }
+        .top-bar{
+            /* color: white;
+            background-color: black; */
+            position: fixed;
+            top: 0;
+            width: 1890px;
+            height: auto;
+        }
+        .top-bar a{
+            /* color: white; */
+            text-decoration: none;
+            float: right;
+            margin-right: 20px;
+        }
+        .bottom-bar{
+            color: white;
+            background-color: black;
+            position: fixed;
+            bottom: 0;
+            width: 1890px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+        Create an ​exercise3.html​ that will be the beginning of your portfolio. Make sure to include:
+            ❏ your name and a brief bio
+            ❏ header, footer, and at least one section element
+            ❏ an ordered or unordered list of links
+            ❏ at least three types of headers
+            ❏ at least three photo elements
+            ❏ a contact form with input elements for email and a submit button
+     -->
+    <span class="top-bar">
+        <h1>SANJUKTA DAS</h1>
+        <h6>Business Intelligence Engineer</h6>
+        <h3>
+            <a href="#" onclick="openContactForm()">Contact</a>
+            <a href="">Resume</a>
+            <a href="#">Portfolio</a>
+            <a href="#">About Me</a>
+        </h3>
+    </span>
+
+    <div class="pic">
+        <img src="sanjukta_das.jpg" alt="" style="width: 150px; height: 200px; position: absolute;">
+        
+    </div>
+
+    <div class="portfolio">
+        <div>Experience</div>
+        <div>Education</div>
+    </div>
+    
+
+    <div align="center" class="bottom-bar">
+        <a href="https://www.linkedin.com/in/sanjukta-das-25333116a/">
+            <i class="fa fa-linkedin" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
+        </a>
+        <a href="https://github.com/Sanjukta-Das/">
+            <i class="fa fa-github" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
+        </a>
+    </div>
+
+
+    <div class="contact-Form" id="contactForm">
+        <form action="">
+            <h2>Contact Me</h2>
+            <div class="name">
+                <i class="fa fa-user icon"></i>
+                <input class="contact-field" type="text" placeholder="Full Name" name="fullname">
+            </div>
+            <div class="email">
+                <i class="fa fa-envelope icon"></i>
+                <input class="contact-field" type="text" placeholder="Email" name="email">
+            </div>
+            <div>
+                <i class="fa fa-comment" aria-hidden="true"></i>
+                <input class="contact-field" type="text" placeholder="Message" name="message">
+            </div>
+            <button>Submit</button>
+        </form>
+    </div>
+
+
+    <script>
+        function openForm() {
+            document.getElementById("contactForm").style.display = "block";
+        }
+    
+    </script>
+</body>
+</html>
