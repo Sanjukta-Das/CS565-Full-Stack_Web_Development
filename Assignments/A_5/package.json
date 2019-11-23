@@ -1,0 +1,16 @@
+{
+  "name": "a_5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "assignment-5",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "sanjukta das",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "express-handlebars": "^3.1.0"
+  }
+}
