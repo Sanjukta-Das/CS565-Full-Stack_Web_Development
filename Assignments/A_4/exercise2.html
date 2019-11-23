@@ -12,30 +12,21 @@
          function reverseDigits(){
              var debug = false;
              var input = 231756;
-             var temp = input
-             var output;
-
+             var output = 0;
+             console.log("input = " + input);
              if(debug){
-                console.log("temp = " + temp);
-             }
-            output = temp % 10;
-            temp = parseInt((temp / 10));
-            if(debug){
-                console.log("output = " + output);
-                console.log("temp = " + temp);
+                 console.log("output = " + output);
             }
-             while(temp > 0){
-                output = ((output * 10) + (temp % 10));
-                temp = parseInt((temp / 10));
+             while(input > 0){
+                output = ((output * 10) + (input % 10));
+                input = parseInt((input / 10));
                 if(debug){
                     console.log("output = " + output);
-                    console.log("temp = " + temp);
+                    console.log("input = " + input);
                 }
              }
-             console.log("input = " + input);
              console.log("output = " + output);
          }
-
          reverseDigits();
      </script>
 
