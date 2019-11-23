@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 10%;
+        }
+        div{
+            display: inline;
+            padding: 5%;
+            background-color: indigo;
+            color: white;
+            font-size: 30px;
+            margin: 20px;
+            border-radius: 10%;
+        }
+    </style>
+</head>
+<body align="center" onload="windowSize()" onresize="windowSize()">
+    <h1>
+        <div id="width"></div>
+        <div id="height"></div>
+    </h1>
+    <script>
+        function windowSize(){
+            document.getElementById("width").innerHTML = "Width : " + document.documentElement.clientWidth;
+            document.getElementById("height").innerHTML = "Height : " + document.documentElement.clientHeight;
+        }
+    </script>
+</body>
+</html>
