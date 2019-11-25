@@ -7,27 +7,34 @@
     <title>Document</title>
     <link rel="stylesheet" type="text/css" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
 
     <style>
         body{
-            font-family: Tahoma, sans-serif;
+            /* font-family: Tahoma, sans-serif; */
+            display: grid;
             width: auto;
             height: auto;
         }
-        .container1{
-            font-family: "Helvetica Neue",Helvetica,"Segoe UI",Tahoma,Arial,sans-serif;
-            padding-top: 15px;
+        .navbar{
+            margin-left: 20%;
+            font-family: "Helvetica Neue";
         }
-        .container1 a{
+        .navbar a, img{
             font-size: 10px;
-            padding: 10px;
+            padding: 5px;
+            padding-right: 15px;
             color: black;
             text-decoration: none;
         }
-        .container1 button{
-            padding:  12px 17px;
+        .navbar button{
+            padding: 5px 20px;
             border-radius: 5px;
             color: white;
+            font-family: "Helvetica Neue";
             background-color: #611f69;
         }
         .container2{
@@ -54,19 +61,22 @@
         }
     
     </style>
-
 </head>
 <body>
-    <div align="center" class="container1">
-        <a href="#" style="font-size: 20px;" <i class="fab fa-slack"></i>><b>slack</b></a>
-        <a href="#">Why Slack?</a>
-        <a href="#">Solutions</a>
-        <a href="#">Resources</a>
-        <a href="#">Enterprise</a>
-        <a href="#" style="margin-right: 300px;" >Pricing</a>
-        <a href="#">Sign in</a>
-        <button> <b>GET STARTED</b> </button>
+    <div class="navbar">
+        <!-- <div class="col"><img src="slack.png" alt="slack" style="width: 90px; height: 60px;"></div> -->
+        <div class="col">
+            <img src="slack.png" alt="slack" style="width: 150px; height: 80px;">
+            <a href="#">Why Slack?</a>
+            <a href="#">Solutions</a>
+            <a href="#">Resources</a>
+            <a href="#">Enterprise</a>
+            <a href="#">Pricing</a>
+        </div>
+        <div class="col"><button>Your Workspace</button></div>
     </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
     <div align="center" class="container2">
         <h1>Whatever work you do, <br> you can do it in Slack</h1>
         <p>Slack gives your team the power and alignment you need to do your best work.</p>
@@ -75,21 +85,190 @@
         <p>Already using Slack? <a href="#">Sign in.</a></p>
         <h1 style="margin-top: 100px;">Put collaboration at your fingertips</h1>
     </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
 
-    <div align="center" class="container3">
+    <div align="right" class="flex-container" style="display: flex; flex-direction: column; float: right;">
         <a href="#">Organize conversation</a>
         <a href="#">Share files and documents</a>
         <a href="#">Find everything in the archive</a>
         <a href="#">Integrate your tools</a>
         <a href="#">Talk it out face-to-face</a>
+        <a href="#" >See the demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
+    <div align="center" class="row">
+        <div class="col">
+            <h1>Efficient teamwork for every enterprise</h1>
+            <p>Big companies save time with Slack by securely collaborating across teams, departments, offices and countries.</p>
+            <a href="">Slack for enterprise  <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="col">
+            <img src="team-slack.png" alt="team-slack" style="width: 500px; height: 500px;">
+        </div>
+            
+            
+    </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
+    <div align="center" class="container5">
+        <div>
+            <h1>You're in good company</h1>
+            <p>Teams of every size, shape and kind have already made Slack the place where their work happens.</p>
+            <a href="">View all customer stories  <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="row">
+            <div class="column">
+                <div class="content">
+                    <img src="" alt="">
+                    <h3></h3>
+                    <p></p>
+
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="content">
+                    <img src="" alt="">
+                    <h3></h3>
+                    <p></p>
+
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="content">
+                    <img src="" alt="">
+                    <h3></h3>
+                    <p></p>
+
+                </div>
+            </div>
+    
+            <div class="column">
+                <div class="content">
+                    <img src="" alt="">
+                    <h3></h3>
+                    <p></p>
+
+                </div>
+            </div>
+        </div>
+            
+    </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
+    <div align="center" class="container6">
+        <div><h1>Get more out of Slack</h1></div>
+
+        <div class="row">
+            <div class="column">
+                <div class="content">
+                    <img src="" alt="">
+                    <h3></h3>
+                    <p></p>
+
+                </div>
+            </div>
+    
+            <div class="column">
+                <div class="content">
+                    <img src="" alt="">
+                    <h3></h3>
+                    <p></p>
+
+                </div>
+            </div>
+        
+            <div class="column">
+                <div class="content">
+                    <img src="" alt="">
+                    <h3></h3>
+                    <p></p>
+
+                </div>
+            </div>
+        </div>
     </div>
 
-    <div align="center" class="container4"></div>
-    <div align="center" class="container5"></div>
-    <div align="center" class="container6"></div>
-    <div align="center" class="container7"></div>
-    <div align="center" class="container8"></div>
-    <div align="center" class="container9"></div>
-    
+    <div align="center" class="container7">
+        <h1>Say hello to the collaboration hub</h1>
+        <button>TRY SLACK FOR FREE</button>
+        <button>CONTACT SALES</button>
+
+    </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
+    <div class="container8" style="display: flex; flex-direction: row; margin-top: 10%; margin-bottom: 10%; font-size: 15px;">
+        <div class="flex-container" style="display: flex; flex-direction: column; padding-left: 10%;">
+            <p>PRODUCT</p>
+            <a href="">Why Slack?</a>
+            <a href="">Enterprise</a>
+            <a href="">Security</a>
+            <a href="">Customer Stories</a>
+            <a href="">Pricing</a>
+            <a href="">Slack Demo</a>
+        </div>
+        <div class="flex-container" style="display: flex; flex-direction: column; padding-left: 10%;">
+            <p>SLACK FOR TEAMS</p>
+            <a href="">Engineering</a>
+            <a href="">Financial Services</a>
+            <a href="">Sales</a>
+            <a href="">IT</a>
+            <a href="">Marketing</a>
+            <a href="">Customer Support</a>
+            <a href="">Human Resources</a>
+            <a href="">Project Management</a>
+            <a href="">Media</a>
+        </div>
+        <div class="flex-container" style="display: flex; flex-direction: column; padding-left: 10%;">
+            <p>RESOURCES</p>
+            <a href="">Slack Tips</a>
+            <a href="">Blog</a>
+            <a href="">Slack Certified Program</a>
+            <a href="">Help Center</a>
+            <a href="">API</a>
+            <a href="">App Directory</a>
+            <a href="">Download Slack</a>
+            <a href="">Partners</a>
+        </div>
+        <div class="flex-container" style="display: flex; flex-direction: column; padding-left: 10%;">
+            <p>COMPANY</p>
+            <a href="">About Us</a>
+            <a href="">Leadership</a>
+            <a href="">News</a>
+            <a href="">Investor Relations</a>
+            <a href="">Media Kit</a>
+            <a href="">Careers</a>
+        </div>
+    </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
+
+    <div align="center" class="row">
+        <div class="col" style="padding-right: 15px;">
+            <a href="">Status</a>
+            <a href="">Privacy & Terms</a>
+            <a href="">Contact Us</a>
+            <a href="">Change Region</a>
+        </div>
+        <div class="col" style="padding: 15px;">
+            <i class="fab fa-twitter" aria-hidden="true"></i>
+            <i class="fab fa-facebook" aria-hidden="true"></i>
+            <i class="fab fa-youtube" aria-hidden="true"></i>
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </div>
+            
+    </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
+    <div align="center" class="container9" style="background-color: rgba(236, 232, 232, 0.795);">
+        <p>
+            © Copyright 2019 Slack Technologies, Inc. All rights reserved. Various trademarks held by their respective owners.
+        </p>
+    </div>
+    <!-- _____________________________________________________________________________________________________________________________________________ -->
+
 </body>
 </html>
