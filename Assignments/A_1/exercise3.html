@@ -1,3 +1,12 @@
+<!-- 
+    Create an ​exercise3.html​ that will be the beginning of your portfolio. Make sure to include:
+        ❏ your name and a brief bio
+        ❏ header, footer, and at least one section element
+        ❏ an ordered or unordered list of links
+        ❏ at least three types of headers
+        ❏ at least three photo elements
+        ❏ a contact form with input elements for email and a submit button
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,76 +17,168 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
         body{
-            width: 100%;
-            margin: auto;
-        }
-        .top-bar{
-            /* color: white;
-            background-color: black; */
-            position: fixed;
-            top: 0;
-            width: 1890px;
-            height: auto;
-        }
-        .top-bar a{
-            /* color: white; */
-            text-decoration: none;
-            float: right;
-            margin-right: 20px;
-        }
-        .bottom-bar{
-            color: white;
             background-color: black;
-            position: fixed;
-            bottom: 0;
-            width: 1890px;
-            height: auto;
+            color: white;
         }
+        .menu-item{
+            padding: 70px; 
+            padding-right: 40px; 
+            text-decoration: none; 
+            color: white;
+        }
+        .tab-btn{
+            background-color: black;
+            border: 3px solid white;
+            /* outline: none; */
+            float: left;
+            cursor: pointer;
+            padding: 14px 16px;
+            font-size: 17px;
+            font-family: 'Times New Roman';
+            font-size: 25px;
+            width: 25%;
+            color: white; 
+        }
+        .tab-btn:hover{
+            background-color: #777;
+        }
+        .tab-content {
+            color: black;
+            display: none;
+            padding: 50px;
+            text-align: center;
+        }
+
+        /* #F84747 */
+
+        #intel-corp {background-color: white}
+        #hsbc{background-color: white;}
+        #parle-agro{background-color: white;}
+        #idbi-cap{background-color: white;}
+        #ohpc{background-color: white;}
+
+        #psu{background-color: white;}
+        #pcc{background-color: white;}
+        #rcm{background-color: white;}
+        #bjb{background-color: white;}
+        
     </style>
 </head>
 <body>
-    <!-- 
-        Create an ​exercise3.html​ that will be the beginning of your portfolio. Make sure to include:
-            ❏ your name and a brief bio
-            ❏ header, footer, and at least one section element
-            ❏ an ordered or unordered list of links
-            ❏ at least three types of headers
-            ❏ at least three photo elements
-            ❏ a contact form with input elements for email and a submit button
-     -->
-    <span class="top-bar">
-        <h1>SANJUKTA DAS</h1>
-        <h6>Business Intelligence Engineer</h6>
-        <h3>
-            <a href="#" onclick="openContactForm()">Contact</a>
-            <a href="">Resume</a>
-            <a href="#">Portfolio</a>
-            <a href="#">About Me</a>
-        </h3>
-    </span>
-
-    <div class="pic">
-        <img src="sanjukta_das.jpg" alt="" style="width: 150px; height: 200px; position: absolute;">
-        
-    </div>
-
-    <div class="portfolio">
-        <div>Experience</div>
-        <div>Education</div>
+    <!-- ----------------------------------------------Menu Items---------------------------------------------- -->
+    <div class="menu-bar" style="float: right; font-size: larger; padding-top: 30px; padding-bottom: 150px;">
+        <a href="#" class="menu-item" onclick="">Home</a>
+        <a href="#" class="menu-item" onclick="">About Me</a>
+        <a href="#" class="menu-item" onclick="">Experience</a>
+        <a href="#" class="menu-item" onclick="">Education</a>
+        <a href="#" class="menu-item" onclick="">Resume</a>
+        <a href="#" class="menu-item" onclick="openContactForm()">Contact</a>
     </div>
     
+    <!-- ----------------------------------------------Home---------------------------------------------- -->
+    <div class="menu-content" id="home">
+        <img src="e3_imgs/sanjukta.jpg" alt="sanjukta" style="border: 3px solid white; ">
+    </div>
+   
+    <!-- ----------------------------------------------About Me---------------------------------------------- -->
+    <div align="center" class="menu-content" id="about-me" style="padding: 20%;">
+        <h1>About Me</h1>
+        <p style="font-size: 30px;">I am Sanjukta, a Computer Science grad student at Portland State University and hold a MBA in Finance, 
+            currently working as a Business Intelligence Engineer intern at Intel Corporation.</p>
+    </div>
+    
+    <!-- ----------------------------------------------Experience---------------------------------------------- -->
+    <div align="center" class="menu-content" id="experience" style="padding: 10%;">
+        <h1>Experience</h1>
+        <div style="display: flex;">            
+            <button class="tab-btn" onclick="openTab('intel-corp', this, '#F84747')" id="default">
+                Intel Corporation
+            </button>
+            <button class="tab-btn" onclick="openTab('hsbc', this, '#F84747')">
+                HSBC
+            </button>
+            <button class="tab-btn" onclick="openTab('parle-agro', this, '#F84747')">
+                Parle Agro India Pvt. Ltd
+            </button>
+            <button class="tab-btn" onclick="openTab('idbi-cap', this, '#F84747')">
+                IDBI Capital
+            </button>
+            <button class="tab-btn" onclick="openTab('ohpc', this, '#F84747')">
+                OHPC
+            </button>
+        </div>
 
-    <div align="center" class="bottom-bar">
-        <a href="https://www.linkedin.com/in/sanjukta-das-25333116a/">
-            <i class="fa fa-linkedin" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
-        </a>
-        <a href="https://github.com/Sanjukta-Das/">
-            <i class="fa fa-github" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
-        </a>
+        <div class="tab-content" id="intel-corp" style="border: 1px solid white;">
+            <h2>Role  :  Profit Optimization Intern</h2>
+            <p style="font-size: 20px;">Intel Corporation.</p>
+        </div>
+        <div class="tab-content" id="hsbc" style="border: 1px solid white;">
+            <h2>HSBC</h2>
+            <p style="font-size: 20px;">Hongkong Shanghai Banking Corporation.</p>
+        </div>
+        <div class="tab-content" id="parle-agro" style="border: 1px solid white;">
+            <h2>Parle Agro India Pvt. Ltd.</h2>
+            <p style="font-size: 20px;">Parle Agro India Private Limited.</p>
+        </div>
+        <div class="tab-content" id="idbi-cap" style="border: 1px solid white;">
+            <h2>IDBI Capital</h2>
+            <p style="font-size: 20px;">IDBI Capital.</p>
+        </div>
+        <div class="tab-content" id="ohpc" style="border: 1px solid white;">
+            <h2>Orissa Hydro Power Corporation</h2>
+            <p style="font-size: 20px;">Orissa Hydro Power Corporation.</p>
+        </div>        
     </div>
 
 
-    <div class="contact-Form" id="contactForm">
+    <!-- ----------------------------------------------Education---------------------------------------------- -->
+    <div align="center" class="menu-content" id="education" style="padding: 10%;">
+        <h1>Education</h1>
+        <div style="display: flex;">            
+            <button class="tab-btn" onclick="openTab('psu', this, '#F84747')" id="default">
+                Portland State University
+            </button>
+            <button class="tab-btn" onclick="openTab('pcc', this, '#F84747')">
+                Portland Community College
+            </button>
+            <button class="tab-btn" onclick="openTab('rcm', this, '#F84747')">
+                Regional College of Management
+            </button>
+            <button class="tab-btn" onclick="openTab('bjb', this, '#F84747')">
+                B. J. B College
+            </button>
+            
+        </div>
+
+        <div class="tab-content" id="psu" style="border: 1px solid white;">
+            <h2>Portland State University</h2>
+            <h2>Masters of Science</h2>
+            <h2>Major : Computer Science</h2>
+            <p style="font-size: 20px;">Classes : </p>
+        </div>
+        <div class="tab-content" id="pcc" style="border: 1px solid white;">
+            <h2>Portland Community College</h2>
+            <h2>Associates of Science Transfer</h2>
+            <h2>Major : Computer Science</h2>
+            <p style="font-size: 20px;">Classes : </p>
+        </div>
+        <div class="tab-content" id="rcm" style="border: 1px solid white;">
+            <h2>Regional College of Management</h2>
+            <h2>Masters of Business Administration</h2>
+            <h2>Major : Finance</h2>
+            <p style="font-size: 20px;">Classes : </p>
+        </div>
+        <div class="tab-content" id="bjb" style="border: 1px solid white;">
+            <h2>B. J. B College</h2>
+            <h2>Bachelors of Business Administration</h2>
+            <h2>Major : Finance</h2>
+            <p style="font-size: 20px;">IDBI Capital.</p>
+        </div>      
+    </div>
+
+    
+    <!-- ----------------------------------------------Contact---------------------------------------------- -->
+    <div class="menu-content" id="contactForm" style="display: none;">
         <form action="">
             <h2>Contact Me</h2>
             <div class="name">
@@ -95,12 +196,57 @@
             <button>Submit</button>
         </form>
     </div>
+    
+    <!-- ----------------------------------------------Footer---------------------------------------------- -->
 
+    <div align="center" class="bottom-bar" style="padding-top: 30px; padding-bottom: 30px; position: fixed; bottom: 0; width: 1890px; height: auto;">
+        <a href="https://www.linkedin.com/in/sanjukta-das-25333116a/" style="padding-right: 100px;">
+            <i class="fa fa-linkedin" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
+        </a>
+        <a href="https://github.com/Sanjukta-Das/" style="padding-right: 100px;">
+            <i class="fa fa-github" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
+        </a>
+    </div>
 
+    <!-- ----------------------------------------------JavaScript---------------------------------------------- -->
     <script>
-        function openForm() {
-            document.getElementById("contactForm").style.display = "block";
+        // function openMenuItem(companyName, element, color){
+        //     var tab_content, tab_btn;
+        //     tab_content = document.getElementsByClassName("tab-content");
+        //     for(var i = 0; i < tab_content.length; i++){
+        //         tab_content[i].style.display = "none";
+        //     }
+
+        //     tab_btn = document.getElementsByClassName("tab-btn");
+        //     for(var i = 0; i < tab_btn.length; i++){
+        //         tab_btn[i].style.backgroundColor = "";
+        //     }
+        //     document.getElementById(companyName).style.display = "block";
+        //     element.style.backgroundColor = color;
+        // }
+
+        function openTab(idName, element, color){
+            var tab_content, tab_btn;
+            tab_content = document.getElementsByClassName("tab-content");
+            for(var i = 0; i < tab_content.length; i++){
+                tab_content[i].style.display = "none";
+            }
+
+            tab_btn = document.getElementsByClassName("tab-btn");
+            for(var i = 0; i < tab_btn.length; i++){
+                tab_btn[i].style.backgroundColor = "";
+            }
+            document.getElementById(idName).style.display = "block";
+            element.style.backgroundColor = color;
         }
+        // Get the element with id="defaultOpen" and click on it
+        document.getElementById("default").click();
+        
+
+
+        // function openForm() {
+        //     document.getElementById("contactForm").style.display = "block";
+        // }
     
     </script>
 </body>
