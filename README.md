@@ -17,7 +17,7 @@
                 - three types of headers
                 - three photo elements
                 - contact form with input elements for email & a submit button.
-# -----------------------------------------------------------------------------------------------------
+# --------------------------------------------------------------------
 
 ## Assignment2 - CSS
 ### exercise1 
@@ -28,7 +28,7 @@
 ### Exercise3 
         - Since completed all the requirements of exercise-3 in Assignment-1 along with most of the 
         styling work, so not much changes are done here.
-# -----------------------------------------------------------------------------------------------------
+# --------------------------------------------------------------------
 
 ## Assignment3 - Layouts
 ### exercise1.html 
@@ -48,7 +48,8 @@
         - created layout#5 using inline-block
 ### exercise8.html
         - created layout#6 using CSS Grid
-# -----------------------------------------------------------------------------------------------------
+# --------------------------------------------------------------------
+
 
 ## Assignment4 - Javascript
 ### exercise1 
@@ -65,13 +66,13 @@
         - exercise-4 shows the width and height of the window whenever it is resized.
 ### Exercise5 
         - in this exercise the background color of the window changes everytime the button is clicked.
-# -----------------------------------------------------------------------------------------------------
+# --------------------------------------------------------------------
 
 ## Assignment5 - Express
         - In this assignment I used the form that was created in the previous assignments and assigned 
         an action and 'post' method to it.
-# -----------------------------------------------------------------------------------------------------
+# --------------------------------------------------------------------
 
 ## Assignment6 - Express, Vue, React
         - .
-# -----------------------------------------------------------------------------------------------------
+# --------------------------------------------------------------------
