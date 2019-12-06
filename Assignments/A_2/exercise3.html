@@ -1,0 +1,225 @@
+<!-- 
+    Create an ​exercise3.html​ that will be the beginning of your portfolio. Make sure to include:
+        ❏ your name and a brief bio
+        ❏ header, footer, and at least one section element
+        ❏ an ordered or unordered list of links
+        ❏ at least three types of headers
+        ❏ at least three photo elements
+        ❏ a contact form with input elements for email and a submit button
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body{
+            background-color: black;
+            color: white;
+        }
+        .menu-item{
+            padding: 70px; 
+            padding-right: 40px; 
+            text-decoration: none; 
+            color: white;
+        }
+        .tab-btn{
+            background-color: black;
+            border: 3px solid white;
+            /* outline: none; */
+            float: left;
+            cursor: pointer;
+            padding: 14px 16px;
+            font-size: 17px;
+            font-family: 'Times New Roman';
+            font-size: 25px;
+            width: 25%;
+            color: white; 
+        }
+        .tab-btn:hover{
+            background-color: #777;
+        }
+        .tab-content {
+            color: black;
+            display: none;
+            padding: 50px;
+            text-align: center;
+        }
+
+        /* #F84747 */
+
+        #intel-corp {background-color: white}
+        #hsbc{background-color: white;}
+        #parle-agro{background-color: white;}
+        #idbi-cap{background-color: white;}
+        #ohpc{background-color: white;}
+
+        #psu{background-color: white;}
+        #pcc{background-color: white;}
+        #rcm{background-color: white;}
+        #bjb{background-color: white;}
+        
+    </style>
+</head>
+<body>
+    <!-- ----------------------------------------------Menu Items---------------------------------------------- -->
+    <div class="menu-bar" style="float: right; font-size: larger; padding-top: 30px; padding-bottom: 150px;">
+        <a href="#home" class="menu-item" onclick="" id="default-page">Home</a>
+        <a href="#experience" class="menu-item" onclick="">Experience</a>
+        <a href="#education" class="menu-item" onclick="">Education</a>
+        <a href="Sanjukta_Das.pdf" target="_blank" class="menu-item" onclick="">Resume</a>
+        <a href="#contactForm" class="menu-item" onclick="openContactForm()">Contact</a>
+    </div>
+    
+    <!-- ----------------------------------------------Home---------------------------------------------- -->
+    <div class="menu-content" id="home">
+        <img src="e3_imgs/sanjukta.jpg" alt="sanjukta" style="width: 60%; height: 50%; margin: 2%;">
+    </div>
+    
+    <!-- ----------------------------------------------Experience---------------------------------------------- -->
+    <div align="center" class="menu-content" id="experience" style="padding: 10%;">
+        <h1>Experience</h1>
+        <div style="display: flex;">            
+            <button class="tab-btn" onclick="openTab('intel-corp', this, '#F84747')" id="default">
+                Intel Corporation
+            </button>
+            <button class="tab-btn" onclick="openTab('hsbc', this, '#F84747')">
+                HSBC
+            </button>
+            <button class="tab-btn" onclick="openTab('parle-agro', this, '#F84747')">
+                Parle Agro India Pvt. Ltd
+            </button>
+            <button class="tab-btn" onclick="openTab('idbi-cap', this, '#F84747')">
+                IDBI Capital
+            </button>
+            <button class="tab-btn" onclick="openTab('ohpc', this, '#F84747')">
+                OHPC
+            </button>
+        </div>
+
+        <div class="tab-content" id="intel-corp" style="border: 1px solid white;">
+            <img src="e3_imgs/intel.jpg" alt="" style="width: 250px; height: 150px;">
+            <h2>Role  :  IOTG Profit Optimization Intern</h2>
+        </div>
+        <div class="tab-content" id="hsbc" style="border: 1px solid white;">
+            <img src="e3_imgs/HSBC.jpg" alt="" style="width: 250px; height: 150px;">
+            <h2>Role  :  HR-Executive</h2>
+        </div>
+        <div class="tab-content" id="parle-agro" style="border: 1px solid white;">
+            <img src="e3_imgs/Parle-Agro.jpg" alt="" style="width: 250px; height: 150px;">
+            <h2>Role  :  Business Development Officer</h2>
+        </div>
+        <div class="tab-content" id="idbi-cap" style="border: 1px solid white;">
+            <img src="e3_imgs/idbi_cap.jpg" alt="" style="width: 250px; height: 150px;">
+            <h2>Role  :  Analyst Intern</h2>
+        </div>
+        <div class="tab-content" id="ohpc" style="border: 1px solid white;">
+            <img src="e3_imgs/ohpc.jpg" alt="" style="width: 250px; height: 150px;">
+            <h2>Role  :  Analyst Intern</h2>
+        </div>        
+    </div>
+
+
+    <!-- ----------------------------------------------Education---------------------------------------------- -->
+    <div align="center" class="menu-content" id="education" style="padding: 10%;">
+        <h1>Education</h1>
+        <div style="display: flex;">            
+            <button class="tab-btn" onclick="openTab('psu', this, '#F84747')" id="default">
+                Portland State University
+            </button>
+            <button class="tab-btn" onclick="openTab('pcc', this, '#F84747')">
+                Portland Community College
+            </button>
+            <button class="tab-btn" onclick="openTab('rcm', this, '#F84747')">
+                Regional College of Management
+            </button>
+            <button class="tab-btn" onclick="openTab('bjb', this, '#F84747')">
+                Utkal University
+            </button>
+            
+        </div>
+
+        <div class="tab-content" id="psu" style="border: 1px solid white;">
+            <img src="e3_imgs/psu.jpg" alt="" style="width: 250px; height: 200px;">
+            <h2>Masters of Science</h2>
+            <h2>Major : Computer Science</h2>
+            <p style="font-size: 20px;">Classes : </p>
+        </div>
+        <div class="tab-content" id="pcc" style="border: 1px solid white;">
+            <img src="e3_imgs/pcc.jpg" alt="" style="width: 250px; height: 200px;">
+            <h2>Associates of Science Transfer</h2>
+            <h2>Major : Computer Science</h2>
+            <p style="font-size: 20px;">Classes : </p>
+        </div>
+        <div class="tab-content" id="rcm" style="border: 1px solid white;">
+            <img src="e3_imgs/rcm.jpg" alt="" style="width: 250px; height: 100px;">
+            <h2>Masters of Business Administration</h2>
+            <h2>Major : Finance</h2>
+            <p style="font-size: 20px;">Classes : </p>
+        </div>
+        <div class="tab-content" id="bjb" style="border: 1px solid white;">
+            <img src="e3_imgs/utkal_university.jpg" alt="" style="width: 250px; height: 200px;">
+            <h2>Bachelors of Business Administration</h2>
+            <h2>Major : Finance</h2>
+            <p style="font-size: 20px;">Classes : </p>
+        </div>      
+    </div>
+
+    
+    <!-- ----------------------------------------------Contact---------------------------------------------- -->
+    <div align="center" class="menu-content" id="contactForm"  style="padding: 10%;">
+        <form action="">
+            <h2>Contact Me</h2>
+            <table  style="padding: 5%; border: 2px solid white;">
+                <tr>
+                    <td style="padding: 10%;"><input class="contact-field" type="text" placeholder="Full Name" name="fullname"></td>
+                </tr>
+                <tr>
+                    <td style="padding: 10%;"><input class="contact-field" type="text" placeholder="Email" name="email"></td>
+                </tr>
+                <tr>
+                    <td style="padding: 10%;"><input class="contact-field" type="text" placeholder="Message" name="message"></td>
+                </tr>
+                <tr>
+                    <td style="padding: 10%;">
+                        <button style="padding: 10%; background-color: yellowgreen; font-size: 30px;  color: white; border-radius: 5px;">Submit</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+    
+    <!-- ----------------------------------------------Footer---------------------------------------------- -->
+
+    <div align="center" class="bottom-bar" style="padding-top: 30px; padding-bottom: 30px; position: fixed; bottom: 0; width: 1890px; height: auto;">
+        <a href="https://www.linkedin.com/in/sanjukta-das-25333116a/" style="padding-right: 100px;">
+            <i class="fa fa-linkedin" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
+        </a>
+        <a href="https://github.com/Sanjukta-Das/" style="padding-right: 100px;">
+            <i class="fa fa-github" aria-hidden="true" style="color: white; margin-left: 40px; font-size:48px;"></i>
+        </a>
+    </div>
+
+    <!-- ----------------------------------------------JavaScript---------------------------------------------- -->
+    <script>  
+        function openTab(idName, element, color){
+            var tab_content, tab_btn;
+            tab_content = document.getElementsByClassName("tab-content");
+            for(var i = 0; i < tab_content.length; i++){
+                tab_content[i].style.display = "none";
+            }
+
+            tab_btn = document.getElementsByClassName("tab-btn");
+            for(var i = 0; i < tab_btn.length; i++){
+                tab_btn[i].style.backgroundColor = "";
+            }
+            document.getElementById(idName).style.display = "block";
+            element.style.backgroundColor = color;
+        }
+        document.getElementById("default").click();
+    </script>
+</body>
+</html>
